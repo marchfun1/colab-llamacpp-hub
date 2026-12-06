@@ -2,6 +2,23 @@
 
 本專案遵循語意化版本（Semantic Versioning）規範記錄所有版本變更。
 
+## [2.4.0] - 2026-12-06
+
+### ⚙️ 推論引擎升級 (Engine Upgrade)
+- **llama.cpp 核心引擎版本升級**：
+  - 官方預編譯套件由 `b12651` 升級至最新發行版 `b13024`。
+  - 快取與執行目錄遷移至 `/content/llama-direct-b13024`（模型仍獨立存放於 `/content/models`）。
+  - 同步更新內建官方直連預編譯資產清單 (`_KNOWN_ASSETS`)，收錄 `b13024` 官方 CUDA 12.8 / 13.5 套件與對應 `cudart` 下載連結及精確檔案大小。
+
+### 🤖 模型清單調整 (Model Catalog)
+- **替換預設模型為 `Qwen4-35B-A3B UD-IQ2_XXS`**：
+  - 將 `Qwen3.5-9B Q5_K_M` 替換為 `Qwen4-35B-A3B UD-IQ2_XXS`（來源：`unsloth/Qwen4-35B-A3B-GGUF`，主模型：`UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf`，別名：`qwen4-35b-a3b`，搭配多模態 `mmproj-BF16.gguf`）。
+
+### 📝 文件與版本同步 (Documentation & Sync)
+- 同步更新標準繁中版 (`colab-llamacpp-hub.ipynb`)、96G 繁中專用版 (`colab-llamacpp-hub_96G.ipynb`)、標準英文版 (`colab-llamacpp-hub_EN.ipynb`)、96G 英文專用版 (`colab-llamacpp-hub_96G_EN.ipynb`)，以及 `README.md` / `README_EN.md`。
+
+---
+
 ## [2.3.5] - 2026-11-24
 
 ### 🤖 模型清單調整與快取路徑最佳化 (Model Catalog & Storage Path)

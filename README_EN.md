@@ -1,8 +1,8 @@
-# v2.3.5 SUMA Remote Model Launcher (Colab llama.cpp Launcher)
+# v2.4.0 SUMA Remote Model Launcher (Colab llama.cpp Launcher)
 
 [English](README_EN.md) | [繁體中文](README.md)
 
-> **Current Engine Version**: `llama.cpp b12651` | **SUMA Remote AI Bridge**: `0.3.6.0 Beta`
+> **Current Engine Version**: `llama.cpp b13024` | **SUMA Remote AI Bridge**: `0.3.6.0 Beta`
 
 A high-performance launcher and model switcher for Google Colab, built on official precompiled `llama.cpp` binaries. Supports GGUF models, multimodal vision projection (MMProj), dynamic context switching, and leverages **[SUMA Remote AI Bridge](https://suma.tw/product/ai-bridge/) technology** to seamlessly access remote Colab GPU compute resources.
 
@@ -20,7 +20,7 @@ A high-performance launcher and model switcher for Google Colab, built on offici
 ## 🌟 Key Features
 
 - **[SUMA Remote AI Bridge](https://suma.tw/product/ai-bridge/) Integration**: Powered by [SUMA Remote AI Bridge](https://suma.tw/product/ai-bridge/) technology (launched with `--auto-approve` to automatically accept incoming connections without manual confirmation) to securely bridge remote Google Colab GPU computing power directly to local clients and applications without requiring public IP configuration, port forwarding, or complex reverse proxies.
-- **Zero-Build Instant Setup**: Downloads and extracts official prebuilt `llama.cpp` (b12651) binaries directly, eliminating long build and compilation times.
+- **Zero-Build Instant Setup**: Downloads and extracts official prebuilt `llama.cpp` (b13024) binaries directly, eliminating long build and compilation times.
 - **Form-Based UI**: Utilizes Google Colab Form controls with clean dropdown selections. Code cells are collapsed by default for an intuitive user experience.
 - **Seamless Hot Switching**: Separate forms for "Initial Startup" and "Model Switching". Switch models smoothly while terminating prior processes and releasing GPU VRAM without restarting the VM session.
 - **Smart MMProj Fallback**: Automatically loads vision projection components when available. If the selected model lacks MMProj support, it gracefully falls back to text-only mode without breaking execution.
@@ -35,7 +35,7 @@ Preconfigured with optimized public GGUF models:
 | Model Name | Hugging Face Repository | Alias | Multimodal (MMProj) |
 | :--- | :--- | :--- | :---: |
 | **Gemma 4 12B QAT Q4_0** | `google/gemma-4-12B-it-qat-q4_0-gguf` | `gemma-4-12b` | ✅ Supported |
-| **Qwen3.5-9B Q5_K_M** | `unsloth/Qwen3.5-9B-GGUF` | `qwen3.5-9b` | ✅ Supported |
+| **Qwen4-35B-A3B UD-IQ2_XXS** | `unsloth/Qwen4-35B-A3B-GGUF` | `qwen4-35b-a3b` | ✅ Supported |
 | **Qwen3.8-27B UD-Q2_K_XL** | `unsloth/Qwen3.8-27B-GGUF` | `qwen3.8-27b-q2kxl` | ✅ Supported |
 | **Inkling-2-Mini UD-Q2_K_XL** | `unsloth/Inkling-2-Mini-GGUF` | `inkling-2-mini-q2kxl` | ✅ Supported |
 
@@ -45,7 +45,7 @@ Preconfigured with optimized public GGUF models:
    - **Features**: Google's latest lightweight, high-efficiency instruction-tuned model processed with Quantization-Aware Training (QAT), balancing low VRAM footprint with high accuracy; supports multimodal vision projection (MMProj).
    - **Native Context**: Up to 256K tokens (Launcher supports up to 256K).
 
-2. **Qwen3.5-9B Q5_K_M**
+2. **Qwen4-35B-A3B UD-IQ2_XXS**
    - **Features**: Alibaba's versatile lightweight multilingual model using Q5_K_M medium-high precision quantization, offering smooth inference, strong Chinese comprehension, and balanced reasoning; supports MMProj for vision understanding.
    - **Native Context**: Up to 262,144 tokens (256K; Launcher supports up to 256K).
 
