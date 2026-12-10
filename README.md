@@ -119,9 +119,3 @@ stop_services()
 
 本專案依照 [MIT License](LICENSE) 規範開源授權。
 各模型權重均受其原始開源許可協議規範（如 Gemma、Qwen 授權協議）。
-
-## 更新日誌
-
-### v2.4.1 (2026-12-10)
-- **96G 專用版**：修復 `NameError: name 'MODEL' is not defined` 錯誤，並將模型固定為 `Qwen3.8-Flash-Next UD-IQ4_XS`（與說明文件一致）。
-- **T4 版**：修復分片 GGUF 模型（如 `Qwen4-35B-A3B UD-IQ2_XXS`）僅下載第一個分片導致 `缺少分片` 錯誤的問題，現會自動依序下載所有分片；並為 MoE 模型（`-a3b`）自動啟用 `cpu-moe = true` 以將專家權重卸載至系統記憶體。

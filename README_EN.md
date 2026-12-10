@@ -119,9 +119,3 @@ stop_services()
 
 This project is released under the [MIT License](LICENSE).
 Individual model weights are governed by their respective upstream licenses (e.g., Google Gemma, Alibaba Qwen).
-
-## Changelog
-
-### v2.4.1 (2026-12-10)
-- **96G Edition**: Fixed `NameError: name 'MODEL' is not defined` and locked the built-in model to `Qwen3.8-Flash-Next UD-IQ4_XS` to match the documentation.
-- **T4 Edition**: Fixed split-shard GGUF downloads (e.g., `Qwen4-35B-A3B UD-IQ2_XXS`) where only the first shard was downloaded, causing a missing shard error; all shards are now downloaded sequentially. Also enabled `cpu-moe = true` automatically for MoE models (`-a3b`) to offload expert weights to system RAM.
