@@ -1,4 +1,4 @@
-# v2.4.3 SUMA Remote Model Launcher (Colab llama.cpp Launcher)
+# v2.5.0 SUMA Remote Model Launcher (Colab llama.cpp Launcher)
 
 [English](README_EN.md) | [繁體中文](README.md)
 
@@ -36,7 +36,7 @@ Preconfigured with optimized public GGUF models:
 | :--- | :--- | :--- | :---: |
 | **Gemma 4 12B QAT Q4_0** | `google/gemma-4-12B-it-qat-q4_0-gguf` | `gemma-4-12b` | ✅ Supported |
 | **Qwen4-35B-A3B UD-IQ2_XXS** | `unsloth/Qwen4-35B-A3B-GGUF` | `qwen4-35b-a3b` | ✅ Supported |
-| **Qwen3.8-27B UD-Q2_K_XL** | `unsloth/Qwen3.8-27B-GGUF` | `qwen3.8-27b-q2kxl` | ✅ Supported |
+| **Muse-Glimmer-1.5-30B UD-Q2_K_XL** | `unsloth/Muse-Glimmer-1.5-30B-GGUF` | `muse-glimmer-1.5-30b-q2kxl` | ✅ Supported |
 | **Inkling-2-Mini UD-Q2_K_XL** | `unsloth/Inkling-2-Mini-GGUF` | `inkling-2-mini-q2kxl` | ✅ Supported |
 
 ### Model Highlights
@@ -49,9 +49,9 @@ Preconfigured with optimized public GGUF models:
    - **Features**: Alibaba's versatile lightweight multilingual model using Q5_K_M medium-high precision quantization, offering smooth inference, strong Chinese comprehension, and balanced reasoning; supports MMProj for vision understanding.
    - **Native Context**: Up to 262,144 tokens (256K; Launcher supports up to 256K).
 
-3. **Qwen3.8-27B UD-Q2_K_XL**
-   - **Features**: A 27B parameter model utilizing Unsloth Dynamic 2-bit ultra-low-bit quantization (UD-Q2_K_XL), enabling 16GB VRAM GPUs (such as Colab T4) to run large-scale reasoning; supports multimodal vision projection.
-   - **Native Context**: Up to 262,144 tokens (256K; Launcher supports up to 256K).
+3. **Muse-Glimmer-1.5-30B UD-Q2_K_XL**
+   - **Features**: Meta's 30B dense multimodal model designed for agentic workflows, coding, and image/video understanding, quantized with Unsloth Dynamic v3.1 UD-Q2_K_XL (~11.59 GiB) to fit on 16GB GPUs (such as Colab T4); defaults to `mmproj-Muse-Glimmer-1.5-30B-Q4_K_M.gguf` (~1.55 GiB).
+   - **Native Context**: Up to 1,048,576 tokens (1M; Launcher supports up to 256K).
 
 4. **Inkling-2-Mini UD-Q2_K_XL**
    - **Features**: Thinking Machines' MoE multimodal model with Unsloth Dynamic 3.0 UD-Q2_K_XL quantization, balancing low VRAM usage, strong reasoning, and vision capabilities.

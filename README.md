@@ -1,4 +1,4 @@
-# v2.4.3 SUMA 遠端模型啟動器 (Colab llama.cpp Launcher)
+# v2.5.0 SUMA 遠端模型啟動器 (Colab llama.cpp Launcher)
 
 [English](README_EN.md) | [繁體中文](README.md)
 
@@ -36,7 +36,7 @@
 | :--- | :--- | :--- | :---: |
 | **Gemma 4 12B QAT Q4_0** | `google/gemma-4-12B-it-qat-q4_0-gguf` | `gemma-4-12b` | ✅ 支援 |
 | **Qwen4-35B-A3B UD-IQ2_XXS** | `unsloth/Qwen4-35B-A3B-GGUF` | `qwen4-35b-a3b` | ✅ 支援 |
-| **Qwen3.8-27B UD-Q2_K_XL** | `unsloth/Qwen3.8-27B-GGUF` | `qwen3.8-27b-q2kxl` | ✅ 支援 |
+| **Muse-Glimmer-1.5-30B UD-Q2_K_XL** | `unsloth/Muse-Glimmer-1.5-30B-GGUF` | `muse-glimmer-1.5-30b-q2kxl` | ✅ 支援 |
 | **Inkling-2-Mini UD-Q2_K_XL** | `unsloth/Inkling-2-Mini-GGUF` | `inkling-2-mini-q2kxl` | ✅ 支援 |
 
 ### 模型特色介紹
@@ -49,9 +49,9 @@
    - **模型特色**：阿里通義千問優秀的輕量多語言模型，採用 Q5_K_M 中高精度量化，推論流暢、中文理解與綜合推理表現均衡；亦支援搭配 MMProj 進行視覺理解。
    - **原生架構上下文**：最高 262,144 tokens（256K，本啟動器支援最高配置至 256K）。
 
-3. **Qwen3.8-27B UD-Q2_K_XL**
-   - **模型特色**：27B 中大參數量模型，透過極致的 UD-Q2 超低位元量化技術，讓 16GB 顯卡記憶體（如 Colab T4）也能載入大參數量模型進行高難度推理；亦支援多模態視覺投影。
-   - **原生架構上下文**：最高 262,144 tokens（256K，本啟動器支援最高配置至 256K）。
+3. **Muse-Glimmer-1.5-30B UD-Q2_K_XL**
+   - **模型特色**：Meta 推出的 30B 密集式多模態模型，擅長代理工作流程、程式設計與視覺／影片理解；採用 Unsloth Dynamic v3.1 UD-Q2_K_XL 量化（約 11.59 GiB），可在 16GB 顯卡記憶體環境（如 Colab T4）載入運作；預設搭配 `mmproj-Muse-Glimmer-1.5-30B-Q4_K_M.gguf`（約 1.55 GiB）。
+   - **原生架構上下文**：最高 1,048,576 tokens（1M，本啟動器支援最高配置至 256K）。
 
 4. **Inkling-2-Mini UD-Q2_K_XL**
    - **模型特色**：Thinking Machines 的 MoE 多模態模型，採用 Unsloth Dynamic 3.0 UD-Q2_K_XL 量化，兼顧低顯卡記憶體佔用、綜合推理與視覺理解能力。
